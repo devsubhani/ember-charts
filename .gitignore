@@ -25,3 +25,4 @@ vendor/
 /libpeerconnection.log
 npm-debug.log
 testem.log
+config.bat
