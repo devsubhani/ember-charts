@@ -5,3 +5,4 @@ gh_pages/
 node_modules/
 tmp/
 vendor/
+config.bat
